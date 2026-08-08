@@ -1,0 +1,4 @@
+interface:
+  display_name: "英语阅读笔记"
+  short_description: "Turn annotated reading materials into concise study notes"
+  default_prompt: "Use $english-reading-notes to update my existing Feishu reading notebook from teacher notes and annotated materials."
